@@ -93,7 +93,7 @@ module.exports = {
             counties.push({ total: scotTotal, visited: scotland?.visited ?? 0, name: "Scotland" });
         }
 
-        const walTotal = 223;
+        const walTotal = 224;
         const wal = wales != null ? walTotal - wales.total : walTotal;
         if (wales != null) { wales.name = "Wales (on map)"; counties.push(wales); }
         counties.push({ total: wal, visited: 0, name: wales != null ? "Wales (not on map)" : "Wales" });
